@@ -1,0 +1,29 @@
+# Build
+target/
+*.class
+*.jar
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Minecraft server files
+world/
+world_nether/
+world_the_end/
+plugins/
+crash-reports/
+banned-players.json
+banned-ips.json
+ops.json
+whitelist.json
+server.properties
+eula.txt

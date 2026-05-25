@@ -1,0 +1,64 @@
+name: test
+version: '${version}'
+
+main: test.test.Test
+api-version: '1.21.11'
+load: POSTWORLD
+
+commands:
+  hello:
+    description: 테스트 명령어
+    usage: /hello
+
+  heal:
+    description: 체력 회복 명령어
+    usage: /heal
+
+  setshop:
+    description: 상점 위치 설정 관리자 명령어
+    usage: /setshop
+
+  testreload:
+    description: 플러그인 설정 리로드 관리자 명령어
+    usage: /testreload
+
+  spawnexchange:
+    description: 마석 거래상 NPC 생성 관리자 명령어
+    usage: /spawnexchange
+
+  spawnbank:
+    description: 은행 NPC 생성 관리자 명령어
+    usage: /spawnbank
+
+  dungeon:
+    description: 던전 명령어
+    usage: /dungeon
+
+permissions:
+  test.heal:
+    description: /heal 명령어 사용 권한
+    default: op
+
+  test.admin.setshop:
+    description: 상점 위치 설정 권한
+    default: op
+
+  test.admin.breakshop:
+    description: 상점 블록 제거 권한
+    default: op
+
+  test.admin.reload:
+    description: 플러그인 설정 리로드 권한
+    default: op
+
+  test.admin.spawnexchange:
+    description: 마석 거래상 NPC 생성 권한
+    default: op
+
+  test.admin.spawnbank:
+    description: 은행 NPC 생성 권한
+    default: op
+
+  test.admin.dungeon:
+    description: 던전 관리자 권한
+    default: op

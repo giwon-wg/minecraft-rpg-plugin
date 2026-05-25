@@ -1,0 +1,71 @@
+shop-products:
+  beginner_sword:
+    price: 300
+
+  bread_bundle:
+    price: 50
+
+  shield:
+    price: 500
+
+  bow:
+    price: 700
+
+monster-rewards:
+
+  #chance: 드랍 확률 / 100.0 -> 100%, 10.0 -> 10%
+
+  ZOMBIE:
+    display-name: "좀비"
+    enabled: true
+    coin-min: 1
+    coin-max: 2
+    chance: 100.0
+
+  SKELETON:
+    display-name: "스켈레톤"
+    enabled: true
+    coin-min: 2
+    coin-max: 3
+    chance: 100.0
+
+  CREEPER:
+    display-name: "크리퍼"
+    enabled: true
+    coin-min: 3
+    coin-max: 5
+    chance: 100.0
+
+  SPIDER:
+    display-name: "거미"
+    enabled: true
+    coin-min: 1
+    coin-max: 1
+    chance: 100.0
+
+
+magic-stones:
+  LOWEST:
+    display-name: "§7최하급 마석"
+    chance: 60.0
+    sell-price-copper: 5
+
+  LOW:
+    display-name: "§f하급 마석"
+    chance: 25.0
+    sell-price-copper: 20
+
+  MIDDLE:
+    display-name: "§a중급 마석"
+    chance: 11.0
+    sell-price-copper: 100
+
+  HIGH:
+    display-name: "§9상급 마석"
+    chance: 3.5
+    sell-price-copper: 500
+
+  HIGHEST:
+    display-name: "§5최상급 마석"
+    chance: 0.5
+    sell-price-copper: 10000
